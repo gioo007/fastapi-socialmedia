@@ -3,6 +3,7 @@
 # Environment
 .env
 
+
 # Virtual environment
 venv/
 env/
